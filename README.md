@@ -1,68 +1,62 @@
-# 💫 About Me
+# 👋 Hi, I'm Aryan Singh
 
-Hi, I'm **Aryan Singh**, a BCA student and **Data Analyst** & **Python Developer**.
+### **Junior Data Analyst | MIS Executive | Data Analyst | Business Intelligence Analyst**&#x20;
 
-I am passionate about data cleaning, transforming raw data into meaningful insights through data analysis and data visualization. As a fresher, I am continuously improving my skills in Data Analytics, Business Intelligence, and Python Development.
+I am a BCA graduate passionate about MIS and **Data Analytics I enjoy transforming raw data into meaningful insights that support better business decisions.**
 
-### 🚀 Skills & Technologies
+I am continuously developing my technical and analytical skills through hands-on projects, practical problem-solving, and industry-oriented learning.
 
-* Microsoft Excel
-* SQL
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Power BI
-* Data Cleaning
-* Data Transformation
-* Data Visualization
-* Dashboard Development
-* MIS Reporting and Learning new Technologies.
+My focus is on building data-driven solutions using Excel, SQL, Python, and Power BI.
 
-I have worked on academic and personal projects involving data analysis and Python programming. I enjoy solving real-word problems through technology and creating practical, data-driven solutions.
+### 🚀 Technical Skills
 
-I am currently looking for opportunities to gain industry experience, collaborate on meaningful projects, and grow as a Data Analyst and Python Developer.
+- **Data Analytics:** Data Cleaning, Data Analysis, Data Transformation, Exploratory Data Analysis (EDA)
+- **Microsoft Tools:** Excel, Power BI
+- **Programming:** Python
+- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Databases:** PostgreSQL
+- **Business Intelligence:** Dashboard Development, MIS Reporting, KPI Analysis, Data Visualization
+- **Other Tools:** GitHub, Canva
 
-I am a quick learner, dedicated to continuous growth, and expcited to start my professional journey in the IT Industry.
+### 📊 What I'm Working On
 
----
+- Developing interactive Power BI dashboards.
+- Practicing SQL queries and database management.
+- Performing data analysis using Python, Pandas, and NumPy.
+- Building Excel-based business reporting solutions.
+- Exploring AI-powered Data Analytics and workflow automation.
+- Developing real-world projects to solve business problems.
 
-## 🌐 Connect With Me
+### 🎯 Career Objective
 
-* Email: [aryan81358135singh@gmail.com](mailto:aryan81358135singh@gmail.com)
-* LinkedIn: [www.linkedin.com/in/aryan-singh-7811142a6](http://www.linkedin.com/in/aryan-singh-7811142a6)
-* Instagram: [www.instagram.com/alpain_5908](https://www.instagram.com/alpain__5908?igsh=ZGs2aWY3b2hncHo0)
-* X: https://x.com/InsightByAryan
----
+I am looking for opportunities as a **Junior Data Analyst, MIS Executive, Data Analyst, or BI Analyst**, where I can apply my analytical skills, learn from industry professionals, and contribute to data-driven business solutions.
 
-## 💻 Tech Stack
+I believe in continuous learning, practical implementation, and turning data into actionable insights.
 
-* Python
-* SQL
-* Power BI
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* PostgreSQL
-* Canva
+### 🌐 Connect With Me
 
----
+- 📧 Email: [aryan81358135singh@gmail.com](mailto\:aryan81358135singh@gmail.com)
+- 💼 LinkedIn: [https://www.linkedin.com/in/aryan-singh-7811142a6](https://www.linkedin.com/in/aryan-singh-7811142a6)
+- 🐦 X (Twitter): [https://x.com/InsightByAryan](https://x.com/InsightByAryan)
+- 📸 Instagram: [https://www.instagram.com/alpain__5908](https://www.instagram.com/alpain__5908)
 
-## 📊 GitHub Stats
+### 🛠️ Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AryanSinghData8135\&show_icons=true\&theme=dark)
+Python | SQL | Excel | Power BI | Pandas | NumPy | Matplotlib | Seaborn | PostgreSQL | GitHub
 
-![GitHub Streak](https://streak-stats.demolab.com?user=AryanSinghData8135\&theme=dark)
+### 📈 GitHub Analytics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AryanSinghData8135\&layout=compact\&theme=dark)
+
+
+
+
+
 
 ---
 
-⭐ Always learning, building projects, and improving my skills in Data Analytics and Python Development.
+### 💡 My Philosophy
 
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**"Turning Data Into Meaningful Insights, One Project at a Time."**
+
+⭐ Thank you for visiting my GitHub profile!
+
