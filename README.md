@@ -6,7 +6,7 @@ I am a BCA graduate passionate about MIS and **Data Analytics I enjoy transformi
 
 I am continuously developing my technical and analytical skills through hands-on projects, practical problem-solving, and industry-oriented learning.
 
-My focus is on building data-driven solutions using Excel, SQL, Python, and Power BI.
+My focus is on building data-driven solutions using Excel, SQL, Python, Power BI, Statistics & AI Automation.
 
 ### 🚀 Technical Skills
 
@@ -29,7 +29,7 @@ My focus is on building data-driven solutions using Excel, SQL, Python, and Powe
 
 ### 🎯 Career Objective
 
-I am looking for opportunities as a **Junior Data Analyst, MIS Executive, Data Analyst, or BI Analyst**, where I can apply my analytical skills, learn from industry professionals, and contribute to data-driven business solutions.
+I am looking for opportunities as a **Junior Data Analyst, MIS Executive or BI Analyst**, where I can apply my analytical skills, learn from industry professionals, and contribute to data-driven business solutions.
 
 I believe in continuous learning, practical implementation, and turning data into actionable insights.
 
@@ -42,7 +42,7 @@ I believe in continuous learning, practical implementation, and turning data int
 
 ### 🛠️ Tech Stack
 
-Python | SQL | Excel | Power BI | Pandas | NumPy | Matplotlib | Seaborn | PostgreSQL | GitHub
+Python | SQL | Excel | Power BI | Pandas | NumPy | Matplotlib | Seaborn | PostgreSQL | GitHub | Statistics | AI Automation
 
 ### 📈 GitHub Analytics
 
