@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aryan Singh
 
-### **Junior Data Analyst | MIS Executive | Data Analyst | Business Intelligence Analyst**&#x20;
+### **Junior Data Analyst | MIS Executive | Business Intelligence Analyst**&#x20;
 
 I am a BCA graduate passionate about MIS and **Data Analytics I enjoy transforming raw data into meaningful insights that support better business decisions.**
 
